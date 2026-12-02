@@ -16,4 +16,4 @@ if (valor > 100) {
     console.log("Nenhum desconto aplicado.");
 }
 
-// console.log("O valor final foi de R$" + valor_final);
+console.log("O valor final foi de R$" + valor_final);
